@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Feedback</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="form-container">
+
+<h2>Feedback Form</h2>
+
+<form onsubmit="return feedbackSubmit()">
+
+<input type="text"
+placeholder="Your Name"
+required>
+
+<select required>
+
+<option>⭐⭐⭐⭐⭐ Excellent</option>
+<option>⭐⭐⭐⭐ Good</option>
+<option>⭐⭐⭐ Average</option>
+<option>⭐⭐ Poor</option>
+<option>⭐ Bad</option>
+
+</select>
+
+<textarea rows="5"
+placeholder="Write Your Feedback"
+required></textarea>
+
+<button type="submit">
+Submit Feedback
+</button>
+
+</form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

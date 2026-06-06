@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Adoption Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="pets.html">Pets</a>
+<a href="adoption.html">Adoption</a>
+</nav>
+
+<div class="form-container">
+
+<h2>Animal Adoption Form</h2>
+
+<form onsubmit="return adoptionSubmit()">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<input type="number" placeholder="Age" required>
+
+ <select required>
+
+<option>Select Pet</option>
+
+<option>Buddy - Labrador</option>
+<option>Rocky - German Shepherd</option>
+<option>Mittens - Persian Cat</option>
+<option>Luna - Siamese Cat</option>
+<option>Snowy - Rabbit</option>
+<option>Daisy - Cow</option>
+<option>Bella - Goat</option>
+<option>Rama - Cow</option>
+<option>Spirit - Horse</option>
+<option>Bura - Goat</option>
+
+</select>
+
+<textarea rows="5"
+placeholder="Why do you want to adopt this pet?"
+required></textarea>
+
+<button type="submit">
+Submit Application
+</button>
+
+</form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
